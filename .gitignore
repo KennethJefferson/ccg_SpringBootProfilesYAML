@@ -1,0 +1,55 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE - IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE - Eclipse/STS
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# IDE - VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+*.log
+logs/
+
+# Application
+application-local.properties
+application-local.yml
+*.env
+.env.local
+
+# Build
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven Wrapper
+.mvn/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar

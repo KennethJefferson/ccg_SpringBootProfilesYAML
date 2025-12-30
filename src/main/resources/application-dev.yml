@@ -1,0 +1,28 @@
+# ============================================
+# Development Environment Configuration (YAML)
+# ============================================
+# This file is loaded when spring.profiles.active=dev
+
+data:
+  profile-environment: dev
+
+  db-details:
+    - db-name: dev_database
+      user: dev_user
+      password: dev_pass
+      host: localhost
+
+    - db-name: dev_database_secondary
+      user: dev_user_2
+      password: dev_pass_2
+      host: localhost:5433
+
+server:
+  port: 8081
+  error:
+    include-message: always
+    include-stacktrace: always
+
+logging:
+  level:
+    com.example.profiles: DEBUG

@@ -1,0 +1,28 @@
+# ============================================
+# Test/QE Environment Configuration (YAML)
+# ============================================
+# This file is loaded when spring.profiles.active=test
+
+data:
+  profile-environment: test
+
+  db-details:
+    - db-name: test_database
+      user: test_user
+      password: test_pass
+      host: test.database.local
+
+    - db-name: qa_staging_db
+      user: qa_user
+      password: qa_pass
+      host: qa.database.local
+
+server:
+  port: 8082
+  error:
+    include-message: always
+    include-stacktrace: on_param
+
+logging:
+  level:
+    com.example.profiles: INFO

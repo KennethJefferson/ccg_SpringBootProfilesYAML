@@ -1,0 +1,32 @@
+# ============================================
+# Production Environment Configuration (YAML)
+# ============================================
+# This file is loaded when spring.profiles.active=prod
+
+data:
+  profile-environment: production
+
+  db-details:
+    - db-name: prod_database
+      user: prod_user
+      password: prod_secure_password
+      host: prod.database.company.com
+
+    - db-name: prod_replica
+      user: prod_readonly
+      password: prod_readonly_pass
+      host: prod-replica.database.company.com
+
+server:
+  port: 80
+  error:
+    include-message: never
+    include-stacktrace: never
+
+logging:
+  level:
+    com.example.profiles: WARN
+
+spring:
+  jmx:
+    enabled: false

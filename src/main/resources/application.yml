@@ -1,0 +1,26 @@
+# ============================================
+# Spring Boot Profiles Demo - YAML Configuration
+# ============================================
+# Note: If both .properties and .yml exist, .properties takes precedence
+# To use YAML, rename or delete the .properties files
+
+spring:
+  application:
+    name: springboot-profiles-demo
+
+  # Active profile selection
+  profiles:
+    active: dev
+    # Include additional profiles that are always active
+    # include: common,logging
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: WARN
+    com.example.profiles: INFO
+
+# Main banner can be disabled for cleaner output
+# spring.main.banner-mode: off
